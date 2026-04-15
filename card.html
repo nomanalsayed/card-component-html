@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Testimonial Card - Flipped Notch</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-slate-200 min-h-screen flex items-center justify-center p-6">
+
+    <!-- Card Wrapper -->
+    <div class="w-full max-w-[420px] flex flex-col rounded-[30px] overflow-hidden bg-transparent">
+
+        <!-- TOP SECTION: Testimonial content (Gray) -->
+        <div class="bg-[#f8f9fa] grow px-[2.2rem] pt-[2.2rem] pb-12 rounded-t-[30px] rounded-bl-[30px] relative">
+            <!-- Quote Icon (Optimized) -->
+            <div class="text-black/5 absolute top-[2.2rem] left-[2.2rem]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" aria-hidden="true"
+                    class="fill-current">
+                    <path
+                        d="M61 12c.8-.9 2.1-1.3 3.4-.9h.1c1.7.5 2.7 2.4 2.2 4.1-2.8 5-4.2 9.3-5 12.3-.3 1.5-.5 2.7-.6 3.5-.1.4-.1.7-.1 1 0 .1 0 .2 0 .3 0 .1 0 .2 0 .3v.3l-.1.5h.5c10 0 18.1 8.1 18.1 18.2 0 10-8.1 18.1-18.1 18.1-10.1 0-18.2-8.1-18.2-18.1 0-8.4 5-24.9 17.8-39z" />
+                    <path
+                        d="M18.4 11.9c.8-.9 2.1-1.2 3.4-.8h.1c1.7.5 2.7 2.3 2.2 4.1-2.8 5-4.2 9.3-5 12.3-.3 1.5-.5 2.7-.6 3.5-.1.4-.1.7-.1 1 0 .1 0 .2 0 .3v.3l-.1.5h.5C28.7 32.8 36.8 40.9 36.8 51s-8.1 18.2-18.2 18.2C8.6 69.2.5 61.1.5 51.1s4.9-24.3 17.3-38.3l.6-.9z" />
+                </svg>
+            </div>
+            <!-- Text with matching bg and 2px padding -->
+            <p
+                class="text-[1.5rem] leading-[1.3] text-[#101010] m-0 font-medium tracking-tight mt-[3rem] relative z-20 bg-[#f8f9fa] p-[2px]">
+                Working with Noman was a game-changer. He delivered a design system that not only looked beautiful but
+                also scaled perfectly with our growing team.
+            </p>
+        </div>
+
+        <!-- BOTTOM SECTION: Profile Chip (Notch) -->
+        <div class="flex items-end relative mt-[-1px]">
+            <div class="bg-transparent text-black flex items-center gap-[0.8rem] pl-2 pb-[10px] z-10 relative">
+                <!-- Avatar -->
+                <div
+                    class="w-12 h-12 rounded-full overflow-hidden bg-slate-100 flex-shrink-0 border-2 border-white shadow-sm mt-4">
+                    <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Michael" alt="Avatar"
+                        class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col pr-4 pt-4">
+                    <strong class="text-[#101010] block text-[1.1rem] font-semibold leading-tight">Michael Chen</strong>
+                    <span class="text-[#555] text-[0.8rem] block">Product Director, InnovateLabs</span>
+                </div>
+            </div>
+
+            <!-- The Notch Filling the remaining space at the bottom -->
+            <div class="grow self-stretch bg-transparent relative split-notch">
+                <!-- Gray background part -->
+                <div
+                    class="absolute left-[30px] top-0 right-0 bottom-0 bg-[#f8f9fa] rounded-br-[30px] rounded-bl-[16px]">
+                </div>
+
+                <!-- Top Inverted Corner Mask (Optimized) -->
+                <div class="absolute top-0 left-0 w-[30px] h-[30px] bg-[#f8f9fa]"
+                    style="-webkit-mask-image: url(&quot;data:image/svg+xml;utf8,<svg width='25' height='25' viewBox='0 0 25 25' fill='black' xmlns='http://www.w3.org/2000/svg'><path d='M25 25h-1C24 11.7 13.3 1 0 1V0h25v25z'/></svg>&quot;); mask-image: url(&quot;data:image/svg+xml;utf8,<svg width='25' height='25' viewBox='0 0 25 25' fill='black' xmlns='http://www.w3.org/2000/svg'><path d='M25 25h-1C24 11.7 13.3 1 0 1V0h25v25z'/></svg>&quot;); -webkit-mask-size: 100% 100%; mask-size: 100% 100%;">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
